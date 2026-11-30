@@ -37,6 +37,10 @@ public class Character{
         this.sword = sword ;
     }
 
+    public void unequipSword(){
+        this.sword = null ;
+    }
+
 
     public  double totalDamage(){
         if(this.sword == null){
@@ -48,6 +52,10 @@ public class Character{
 
     public void equipShield(Shield shield){
         this.shield = shield ;
+    }
+
+    public void unequipShield(){
+        this.shield = null ;
     }
 
     public double totalShield(){
